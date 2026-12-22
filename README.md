@@ -9,4 +9,4 @@
 - автоматизація на Python і PowerShell
 - розпізнавання мовлення та документів за допомогою ШІ
 
-**Стек:** BAF · Python · JavaScript · Google Apps Script · PowerShell
+**Стек:** BAF · Python · C++ · C# · Java · Delphi · SQL · Symfony · JavaScript · Google Apps Script · PowerShell
